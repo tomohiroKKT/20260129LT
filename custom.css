@@ -2,10 +2,9 @@
 
 @import "default";
 @import url("https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&display=swap");
-section {
+.section {
     color: #656d76;
     font-family: "Noto Sans JP", sans-serif;
-    font-size: 20px;
     line-height: 1.7;
     padding-bottom: 1em;
 }
@@ -15,8 +14,14 @@ section.title {
     color: white;
 }
 
-section.title h1,
-section.title h3,
+section.title h1{
+    color:white;
+}
+
+section.title h3{
+    color: white;
+}
+
 section.title h6 {
     color: white;
 }
@@ -68,7 +73,6 @@ section table th {
 header {
     width: 100%;
     padding: 10px;
-    font-size: 1.5em;
     font-weight: bold;
     border-bottom: 2px solid #5e80ad;
     /* 下線を追加 */

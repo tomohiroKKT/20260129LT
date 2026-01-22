@@ -4,26 +4,25 @@ theme: customLT
 class: lead
 paginate: true
 size: 16:9
+
 ---
-
 <!---_class: title--->
-# MarkdownからスライドとブログとLPを生成する話
+# AI時代のキャリアとの付き合い方
 <br>
 <br>
 <br>
 
-> # テーマ
->
-> ### AI時代のキャリアとの付き合い方
+> ### サブテーマ
+> ### MarkdowからスライドとLPとブログを作る
 
 <br>
-<br>
-<br>
-角田 智寛(Tomohiro Kakuta)
+
+### 角田 智寛(Tomohiro Kakuta)
 
 ---
 
 <!-- _header: 自己紹介 -->
+
 # 合同会社TecH-X　![height:50](./img/logo.png)
 # 代表 角田 智寛(かくたともひろ)
 
@@ -37,6 +36,7 @@ size: 16:9
 - 餃子、ワイン、日本酒、映画、読書
 
 ![bg right:33% height:400](./img/me.jpg)
+
 <!-- footer: 20260129LT会 -->
 
 ---
@@ -76,6 +76,8 @@ size: 16:9
 - 再利用しやすい
 
 ![bg right:40% height:300](./img/marp.png)
+
+
 
 ---
 
@@ -133,12 +135,15 @@ size: 16:9
 
 - 履歴書に記載されたプロジェクトの規模やプロジェクト内での立ち位置などを面接時に掘り下げつつ、*業界歴30年の代表取締役自らが面談*する中で、ITスキルのレベルを総合的に判断している。
 
-## ロート製薬はエントリーシートの書類選考廃止<br>対話を起点とした「Entry Meet採用」を導入
+
+---
+<!-- _class: top-image -->
+
+![bg left height:400](./img/meet.png)
+
+###  ◾️ロート製薬の事例<br>エントリーシートの書類選考廃止<br>対話を起点とした<br>「Entry Meet採用」を導入
 
 参考：https://www.rohto.co.jp/news/release/2025/1215_01
-　　　「IT・デジタル人材の労働市場に関する研究調査事業」
-
-![bg left:40% height:300](./img/meet.png)
 
 ---
 <!-- _header: 本題：スキルレベルの把握方法 -->
@@ -164,45 +169,52 @@ size: 16:9
 
 ![bg left ](./img/robot.png)
 
-# 2025年6月<br>カスタマーサポート案件が終了
+# 2025年6月<br>突然の案件終了通告
 
-## 理由<br>他社から「AIチャットボット + 少人数」の提案があったため
-
+## 理由
+* 案件が他社へ移管
+* 安い人件費での提案
+* 生成AIの導入
 
 ---
 
+<!-- _header: AIに仕事が奪われる -->
+
+# 米国の雇用の約47%が自動化の影響を受ける
+
+*Frey & Osborne (2013) "The Future of Employment"*
+
+# OECD (2022) の研究によると、<br>完全に自動化可能なスキルは全体の18〜27%に留まる。
+
+## 奪われるのは仕事ではなく**タスク**
 
 ---
+<!-- _header: 次の案件で求められたこと -->
+
+# リーダー職として参画
+# 人をつなぎ、調整する役割
 
 
+
+> # ヒューマンスキルの重要性を知る
+> # ※やりたがらない人が多い
+---
+
+<!-- _header: まとめ -->
+
+# AIは敵ではない
+> ## より本質的なことに向き合うための時間を提供してくれている
+> ## 価値観を再定義する,whyから始める
+> ## 人にしかできない領域を磨く
+
+
+---
 <!-- _header: 参考文献 -->
 
-# 
+# 参考
+# https://www.rohto.co.jp/news/release/2025/1215_01
+# 厚生労働省
+「IT・デジタル人材の労働市場に関する研究調査事業」
 
 # Marp Basic Sample
 https://speakerdeck.com/yhatt/marp-basic-example?slide=12
-
-
----
-
-
-1. **Bold bold bold bold bold**
-2. *Italic italic italic italic italic*
-3. Mathematical formula
-$$
-\int^2_0 (x+1)dx=\left[\frac{1}{2}x^2+x\right]^2_0=4
-$$ 
-4. Code
-```c
-#include <stdio.h>
-int main() {
-   printf("Hello, World!");
-   return 0;
-}
-```
----
-<!-- _header: 3分割サンプル-->
-
-![bg blur:0px height:500](./img/me.jpg) 
-![bg blur:0px height:500](./img/me.jpg) 
-![bg blur:0px height:500](./img/me.jpg) 
