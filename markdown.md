@@ -1,21 +1,20 @@
 ---
 marp: true
-theme: customLT
+theme: custom
 class: lead
 paginate: true
 size: 16:9
 
 ---
-<!---_class: title--->
+
+<!--- _class: title --->
+
 # AI時代のキャリアとの付き合い方
-<br>
-<br>
 <br>
 
 > ### サブテーマ
 > ### MarkdowからスライドとLPとブログを作る
 
-<br>
 
 ### 角田 智寛(Tomohiro Kakuta)
 
@@ -23,16 +22,15 @@ size: 16:9
 
 <!-- _header: 自己紹介 -->
 
-# 合同会社TecH-X　![height:50](./img/logo.png)
-# 代表 角田 智寛(かくたともひろ)
+## 角田 智寛(かくたともひろ)
 
 ## 経歴
-### 2016年 外資系IT企業へ入社
-### 2018年 フリーランスエンジニアとして独立
-### 2023年 合同会社TecH-Xを設立　代表に就任
-### 2026年　shopifyアプリ開発/ITスクール講師/AWS構築
+2016年 外資系IT企業へ入社
+2018年 フリーランスエンジニアとして独立
+2023年 合同会社TecH-Xを設立　代表に就任
+2026年　shopifyアプリ開発/ITスクール講師/AWS構築
 
-## 趣味
+### 趣味
 - 餃子、ワイン、日本酒、映画、読書
 
 ![bg right:33% height:400](./img/me.jpg)
@@ -80,25 +78,49 @@ size: 16:9
 
 
 ---
+![bg](./img/marpPreview.png)
+
+---
 
 <!-- _header: MarkdownからLP -->
 
-# chatGPTにMarkdownを読み込ませてHTML形式への変換
+# ManusにMarkdownを読みこませて、コードを生成してgithubに連携する
 
-<br>
-<br>
 
-##  cloudflareにて連携すれば、markdownの変更から再度生成するごとにページが自動で更新される
+##  cloudflareにて連携すると、<br>githubにて変更が確認され次第、<br>自動で再度デプロイされる
 
-![bg right:40% height:300](./img/cloud.png)
+デプロイコマンド
+```
+npx wrangler deploy --assets=./dist/public --compatibility-date 2026-01-23
+```
+## [実際に作成したサイトはこちら](https://20260129-manus-lp.kakuemon2018.workers.dev/)
 
+
+![bg right:40% height:500](./img/manus.drawio.svg)
+
+---
+
+
+<!-- _header: Manusの操作画面 -->
+
+![bg height:530](./img/manus-soft.png)
+
+---
+
+<!-- _header: Cloudflareにデプロイした画面 -->
+
+![bg height:400](./img/cloudflare.png)
 
 ---
 
 <!-- _header: Markdownからブログへ -->
 
 # ・QiitaやZennであればmarkdownをそのまま使える
-# ・noteの場合は編集が必要
+# ・noteの場合はchatGPTに読み込ませてnote形式で出力させることが必要
+
+# 投稿した[note](https://note.com/kakuta_tomohiro/n/n5f675961896f)はこちら
+
+![bg right:50% height:700](./img/note.png)
 
 <br>
 <br>
@@ -137,7 +159,7 @@ size: 16:9
 
 
 ---
-<!-- _class: top-image -->
+<!-- _header: 実際の事例 -->
 
 ![bg left height:400](./img/meet.png)
 
@@ -146,7 +168,7 @@ size: 16:9
 参考：https://www.rohto.co.jp/news/release/2025/1215_01
 
 ---
-<!-- _header: 本題：スキルレベルの把握方法 -->
+<!-- _header: スキルレベルの把握方法 -->
 
 # 最初は年次で自動昇格、それ以降はヒューマンスキルが必要に
 <br>
@@ -167,7 +189,7 @@ size: 16:9
 ---
 <!-- _header: 実際にあった話 -->
 
-![bg left ](./img/robot.png)
+![bg left](./img/robot.png)
 
 # 2025年6月<br>突然の案件終了通告
 

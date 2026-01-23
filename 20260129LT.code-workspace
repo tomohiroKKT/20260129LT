@@ -6,7 +6,7 @@
 	],
 	"settings": {
 		"markdown.marp.themes": [
-			"custom.css"
+			"./custom.css"
 		]
 	}
 }

@@ -1,25 +1,27 @@
-/* @theme customLT */
+/* @theme custom */
 
 @import "default";
 @import url("https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&display=swap");
-.section {
+section {
     color: #656d76;
-    font-family: "Noto Sans JP", sans-serif;
+    font-size: 20px;
     line-height: 1.7;
     padding-bottom: 1em;
 }
 
 section.title {
-    background-color: #5e80ad;
+    background-color: #5e9aad;
     color: white;
 }
 
-section.title h1{
-    color:white;
+section.title h1 {
+    color: white;
+    font-size: 3.0rem;
 }
 
-section.title h3{
+section.title h3 {
     color: white;
+    font-size: 1.5rem;
 }
 
 section.title h6 {
@@ -70,9 +72,14 @@ section table th {
     background-color: var(--background-theme);
 }
 
-header {
+li {
+    font-size: 1.3rem;
+}
+
+section>header {
     width: 100%;
     padding: 10px;
+    font-size: 1.5em;
     font-weight: bold;
     border-bottom: 2px solid #5e80ad;
     /* 下線を追加 */
